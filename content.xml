@@ -1,0 +1,905 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260611170705F2BWEK</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260611170705HSQEFH</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>WAGON WHEEL PROJECT</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>SdA inglés lengua extranjera 4º ESO.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>ANTONIO CAMPOS JUÁREZ</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>SdA de la asignatura de inglés lengua extranjera de 4º de ESO en la cual a partir de la canción &quot;Wagon Wheel&quot; de Old Crow Medicine Show, el alumnado explora distintos aspectos culturales de EE.UU y exponen la información ante sus compañeros.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1781190415874</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mq9ms8uj-7zja4l6ad</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq9ms8uk-nn3jcx7rw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación y descripción del proyecto.</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Presentación y descripción del proyecto.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq9ms8uk-nn3jcx7rw</odePageId>
+      <odeBlockId>block-1780919349680-s712nx4ws</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq9ms8uk-nn3jcx7rw</odePageId>
+          <odeBlockId>block-1780919349680-s712nx4ws</odeBlockId>
+          <odeIdeviceId>idevice-1780919349679-4v0xn7hjr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>●   <strong>   Título:</strong> Wagon Wheel</p>
+<p>●   <strong>   Centro de interés o temática:</strong> conocer diversos elementos de la cultura estadounidense a través de la música.</p>
+<p>●<strong>      Nivel al que va dirigido:</strong> 4º ESO</p>
+<p>●<strong>      Temporalización aproximada:</strong> 4 sesiones.</p>
+<p>●    <strong>  Materia:</strong> inglés primera lengua extranjera</p>
+<p>●   <strong>   Idioma</strong>: inglés</p>
+<p>●    <strong>  Descripción general</strong>: buscamos que el alumnado sea capaz de comprender la información lingüística y cultural contenida en una canción y que usen esta como base para hacer una pequeña investigación sobre diferentes aspectos culturales de distintos estados de estados unidos.</p>
+<p>●      <strong>Justificación:</strong> Se trata de que el alumnado realice una pequeña investigación en internet buscando fuentes de información fiables en inglés para posteriormente utilicen esta información para realizar una pequeña presentación oral en inglés con apoyos visuales creados en herramientas como Canva. Esta pequeña situación de aprendizaje nos permite que los alumnos utilicen los ordenadores disponibles en el aula de informática para buscar información en inglés en fuentes fiables y descubrir así diferentes aspectos de la cultura estadounidense y posteriormente realizar una pequeña presentación oral utilizando herramientas digitales y la pizarra digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780919349679-4v0xn7hjr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>●   <strong>   Título:</strong> Wagon Wheel</p>\n<p>●   <strong>   Centro de interés o temática:</strong> conocer diversos elementos de la cultura estadounidense a través de la música.</p>\n<p>●<strong>      Nivel al que va dirigido:</strong> 4º ESO</p>\n<p>●<strong>      Temporalización aproximada:</strong> 4 sesiones.</p>\n<p>●    <strong>  Materia:</strong> inglés primera lengua extranjera</p>\n<p>●   <strong>   Idioma</strong>: inglés</p>\n<p>●    <strong>  Descripción general</strong>: buscamos que el alumnado sea capaz de comprender la información lingüística y cultural contenida en una canción y que usen esta como base para hacer una pequeña investigación sobre diferentes aspectos culturales de distintos estados de estados unidos.</p>\n<p>●      <strong>Justificación:</strong> Se trata de que el alumnado realice una pequeña investigación en internet buscando fuentes de información fiables en inglés para posteriormente utilicen esta información para realizar una pequeña presentación oral en inglés con apoyos visuales creados en herramientas como Canva. Esta pequeña situación de aprendizaje nos permite que los alumnos utilicen los ordenadores disponibles en el aula de informática para buscar información en inglés en fuentes fiables y descubrir así diferentes aspectos de la cultura estadounidense y posteriormente realizar una pequeña presentación oral utilizando herramientas digitales y la pizarra digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq9ms8um-8qqn7ajpa</odePageId>
+  <odeParentPageId>page-mq9ms8uk-nn3jcx7rw</odeParentPageId>
+  <pageName>Protección de datos personales y garantías de derechos digitales.</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos digitales.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos digitales.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq9ms8um-8qqn7ajpa</odePageId>
+      <odeBlockId>block-1780919770279-8i1b1x9hf</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq9ms8um-8qqn7ajpa</odePageId>
+          <odeBlockId>block-1780919770279-8i1b1x9hf</odeBlockId>
+          <odeIdeviceId>idevice-1780919770278-bng5bklsc</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1780919770278-bng5bklsc" title="" href="{{context_path}}/content/resources/INFOGRAFÍA LICENCIAS.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/INFOGRAFÍA LICENCIAS.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780919770278-bng5bklsc","img_0":{"img":"{{context_path}}/content/resources/INFOGRAFÍA LICENCIAS.jpg","thumbnail":"{{context_path}}/content/resources/INFOGRAFÍA LICENCIAS.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq9ms8uo-82b5a6ltz</odePageId>
+  <odeParentPageId>page-mq9ms8uk-nn3jcx7rw</odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq9ms8uo-82b5a6ltz</odePageId>
+      <odeBlockId>block-1780920090147-9ez7meg11</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq9ms8uo-82b5a6ltz</odePageId>
+          <odeBlockId>block-1780920090147-9ez7meg11</odeBlockId>
+          <odeIdeviceId>idevice-1780920090146-uk0pds09f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>EXPOSITION OF THE CULTURAL ASPECTS OF A STATE USING GOOGLE SLIDES.</strong></p>
+<p>En esta SdA vamos a explorar diferentes aspectos culturales de algunos estados de EE.UU. Cada grupo (de tres o cuatro alumnos) elegirá un estado o región de los mencionados en la canción <em>Wagon Wheel</em> que escucharemos y trabajaremos en clase.</p>
+<p>Una vez hayáis decidido que estado vais a explorar tendréis que buscar información en inglés sobre <strong>milestones to visit, traditional food, festivals and folklore, government ann the people.</strong></p>
+<p>Deberéis preparar una presentación utilizando <strong>Google Slides</strong> y exponer vuestra investigación ante vuestros compañeros.</p>
+<p>Seréis evaluados por el profesor y coevaluados por vuestros compañeros de grupo.</p>
+<p>¡¡Mucha suerte y a investigar!!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780920090146-uk0pds09f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>EXPOSITION OF THE CULTURAL ASPECTS OF A STATE USING GOOGLE SLIDES.</strong></p>\n<p>En esta SdA vamos a explorar diferentes aspectos culturales de algunos estados de EE.UU. Cada grupo (de tres o cuatro alumnos) elegirá un estado o región de los mencionados en la canción <em>Wagon Wheel</em> que escucharemos y trabajaremos en clase.</p>\n<p>Una vez hayáis decidido que estado vais a explorar tendréis que buscar información en inglés sobre <strong>milestones to visit, traditional food, festivals and folklore, government ann the people.</strong></p>\n<p>Deberéis preparar una presentación utilizando <strong>Google Slides</strong> y exponer vuestra investigación ante vuestros compañeros.</p>\n<p>Seréis evaluados por el profesor y coevaluados por vuestros compañeros de grupo.</p>\n<p>¡¡Mucha suerte y a investigar!!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq9ms8up-m5xr3f00n</odePageId>
+  <odeParentPageId>page-mq9ms8uo-82b5a6ltz</odeParentPageId>
+  <pageName>Herramientas de curación de contenido.</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenido.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas de curación de contenido.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq9ms8up-m5xr3f00n</odePageId>
+      <odeBlockId>block-1780920841376-jvcloy1n7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq9ms8up-m5xr3f00n</odePageId>
+          <odeBlockId>block-1780920841376-jvcloy1n7</odeBlockId>
+          <odeIdeviceId>idevice-1780920841374-n5mpfkrs0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para desarrollar vuestro proyecto necesitaréis algunas herramientas para la curación de información. Aquí os dejo un par de enlaces a un Padlet con varias herramientas que podéis utilizar y el Symbaloo que yo utilizaré a lo largo de este proyecto.</p>
+<p><strong>Padlet:</strong> <a href="https://padlet.com/acamjua997/recursos-para-el-proyecto-final-jrv55ug9kfdr515q">https://padlet.com/acamjua997/recursos-para-el-proyecto-final-jrv55ug9kfdr515q</a></p>
+<p><strong>Symbaloo:</strong> <a href="https://www.symbaloo.com/home/mix/13eOcXP6HE">https://www.symbaloo.com/home/mix/13eOcXP6HE</a></p>
+<p></p>
+<p>¡Espero que os sea útil!</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780920841374-n5mpfkrs0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para desarrollar vuestro proyecto necesitaréis algunas herramientas para la curación de información. Aquí os dejo un par de enlaces a un Padlet con varias herramientas que podéis utilizar y el Symbaloo que yo utilizaré a lo largo de este proyecto.</p>\n<p><strong>Padlet:</strong> <a href=\"https://padlet.com/acamjua997/recursos-para-el-proyecto-final-jrv55ug9kfdr515q\">https://padlet.com/acamjua997/recursos-para-el-proyecto-final-jrv55ug9kfdr515q</a></p>\n<p><strong>Symbaloo:</strong> <a href=\"https://www.symbaloo.com/home/mix/13eOcXP6HE\">https://www.symbaloo.com/home/mix/13eOcXP6HE</a></p>\n<p></p>\n<p>¡Espero que os sea útil!</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq9ms8uq-xn724vsvx</odePageId>
+  <odeParentPageId>page-mq9ms8uo-82b5a6ltz</odeParentPageId>
+  <pageName>Linea temporal de nuestro proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Linea temporal de nuestro proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Linea temporal de nuestro proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq9ms8uq-xn724vsvx</odePageId>
+      <odeBlockId>block-1780921650119-wv43cxmmj</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq9ms8uq-xn724vsvx</odePageId>
+          <odeBlockId>block-1780921650119-wv43cxmmj</odeBlockId>
+          <odeIdeviceId>idevice-1780921650117-og54guiw0</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1780921650117-og54guiw0" title="" href="{{context_path}}/content/resources/TIMELINE.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/TIMELINE.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780921650117-og54guiw0","img_0":{"img":"{{context_path}}/content/resources/TIMELINE.jpg","thumbnail":"{{context_path}}/content/resources/TIMELINE.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq9ms8ur-44smd2wh1</odePageId>
+  <odeParentPageId>page-mq9ms8uo-82b5a6ltz</odeParentPageId>
+  <pageName>Guía didáctica (Criterios de evaluación).</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica (Criterios de evaluación).</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica (Criterios de evaluación).</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq9ms8ur-44smd2wh1</odePageId>
+      <odeBlockId>block-1780921972352-0szv41u8f</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq9ms8ur-44smd2wh1</odePageId>
+          <odeBlockId>block-1780921972352-0szv41u8f</odeBlockId>
+          <odeIdeviceId>idevice-1780921972349-wpt3m7lk7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780921972349-wpt3m7lk7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mq9ms8ur-44smd2wh1</odePageId>
+      <odeBlockId>block-1781023273032-gkj6ahci7</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq9ms8ur-44smd2wh1</odePageId>
+          <odeBlockId>block-1781023273032-gkj6ahci7</odeBlockId>
+          <odeIdeviceId>idevice-1781023273029-xuupmo5tk</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1781023273029-xuupmo5tk" title="" href="{{context_path}}/content/resources/Tareas y criterios asociados 6.1.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/Tareas y criterios asociados 6.1.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781023273029-xuupmo5tk","img_0":{"img":"{{context_path}}/content/resources/Tareas y criterios asociados 6.1.jpg","thumbnail":"{{context_path}}/content/resources/Tareas y criterios asociados 6.1.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq9ms8us-gx2z0axtx</odePageId>
+  <odeParentPageId>page-mq9ms8uo-82b5a6ltz</odeParentPageId>
+  <pageName>Instrumentos de evaluación.</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación.</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq9ms8us-gx2z0axtx</odePageId>
+      <odeBlockId>block-1781025101728-mk3gun3g9</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq9ms8us-gx2z0axtx</odePageId>
+          <odeBlockId>block-1781025101728-mk3gun3g9</odeBlockId>
+          <odeIdeviceId>idevice-1781025101727-4ei9f6lk0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación os dejo los enlaces a los instrumentos de evaluación que utilizaré para evaluar esta SdA. Hay una rúbrica y una lista de cotejo que utilizaré yo y que debéis consultar solo como guía y una lista de cotejo que vosotros deberéis rellenar para evaluar a cada uno de vuestros compañeros de equipo.</p>
+<p>Rúbrica profesor:</p>
+<p><a href="https://drive.google.com/file/d/1FrjdwHuR0LI6oLHgrXFqON2VjmgkpcTZ/view?usp=sharing">https://drive.google.com/file/d/1FrjdwHuR0LI6oLHgrXFqON2VjmgkpcTZ/view?usp=sharing</a></p>
+<p>Lista de cotejo profesor:</p>
+<p><a href="https://drive.google.com/file/d/1mER5eZkVkRV_pBSKUljB91K2VxYnA-b9/view?usp=sharing">https://drive.google.com/file/d/1mER5eZkVkRV_pBSKUljB91K2VxYnA-b9/view?usp=sharing</a></p>
+<p>Lista de cotejo alumnos:</p>
+<p><a href="https://docs.google.com/forms/d/e/1FAIpQLScIZuJcuCF_qEXycU8EN-VuLV0baYJIkTfRRdbhg_BI3kxzLQ/viewform">https://docs.google.com/forms/d/e/1FAIpQLScIZuJcuCF_qEXycU8EN-VuLV0baYJIkTfRRdbhg_BI3kxzLQ/viewform</a></p>
+<p></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1781025101727-4ei9f6lk0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación os dejo los enlaces a los instrumentos de evaluación que utilizaré para evaluar esta SdA. Hay una rúbrica y una lista de cotejo que utilizaré yo y que debéis consultar solo como guía y una lista de cotejo que vosotros deberéis rellenar para evaluar a cada uno de vuestros compañeros de equipo.</p>\n<p>Rúbrica profesor:</p>\n<p><a href=\"https://drive.google.com/file/d/1FrjdwHuR0LI6oLHgrXFqON2VjmgkpcTZ/view?usp=sharing\">https://drive.google.com/file/d/1FrjdwHuR0LI6oLHgrXFqON2VjmgkpcTZ/view?usp=sharing</a></p>\n<p>Lista de cotejo profesor:</p>\n<p><a href=\"https://drive.google.com/file/d/1mER5eZkVkRV_pBSKUljB91K2VxYnA-b9/view?usp=sharing\">https://drive.google.com/file/d/1mER5eZkVkRV_pBSKUljB91K2VxYnA-b9/view?usp=sharing</a></p>\n<p>Lista de cotejo alumnos:</p>\n<p><a href=\"https://docs.google.com/forms/d/e/1FAIpQLScIZuJcuCF_qEXycU8EN-VuLV0baYJIkTfRRdbhg_BI3kxzLQ/viewform\">https://docs.google.com/forms/d/e/1FAIpQLScIZuJcuCF_qEXycU8EN-VuLV0baYJIkTfRRdbhg_BI3kxzLQ/viewform</a></p>\n<p></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
